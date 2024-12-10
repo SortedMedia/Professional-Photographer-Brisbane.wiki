@@ -8,27 +8,39 @@ As the leading professional photographer Brisbane, Sorted Media offers a diverse
 
 **Portrait Photography:** From corporate headshots to creative personal portraits, we create images that showcase your personality and professionalism.
 **Event Photography:** Whether it’s a wedding, conference, or private party, we ensure no moment goes unnoticed.
+
 **Commercial Photography:** Enhance your brand image with high-quality visuals tailored to your marketing goals.
+
 **Product Photography:** Highlight your products with clean, detailed, and eye-catching images that drive customer interest.
+
 **Real Estate Photography:** Showcase properties with stunning visuals that attract buyers and investors.
+
 **Lifestyle Photography:** Capture candid moments and authentic experiences in beautifully composed shots.
+
 Whatever your photography needs, our team of experts ensures every image reflects professionalism and creativity.
 
 ### The Benefits of Hiring a Professional Photographer Brisbane
 Working with a professional photographer Brisbane like Sorted Media provides several advantages:
 
 **Expertise and Skill:** Our photographers are trained in the latest techniques and use state-of-the-art equipment to deliver exceptional results.
+
 **Tailored Services:** We customise every project to meet your specific requirements, ensuring your vision comes to life.
+
 **Attention to Detail:** From composition to editing, we focus on every detail to ensure perfection in every image.
+
 **Reliability and Professionalism:** You can trust Sorted Media to handle your photography needs with dedication and punctuality.
+
 Whether it’s a personal milestone or a business requirement, our expertise guarantees stunning visuals every time.
 
 ### What Sets Sorted Media Apart?
 As a premier professional photographer Brisbane, Sorted Media stands out for our commitment to quality and customer satisfaction. Our team goes beyond the basics to provide creative solutions that elevate your photography experience. Here’s what makes us unique:
 
 **Creative Vision:** We approach every project with fresh ideas and artistic flair.
+
 **Client-Centric Approach:** Your goals and preferences are at the heart of everything we do.
+
 **Comprehensive Packages:** We offer a variety of services and pricing options to suit different needs and budgets.
+
 **Exceptional Results:** Our portfolio speaks for itself, showcasing our ability to capture stunning and meaningful images.
 
 ### Book Your Professional Photographer Brisbane Today
